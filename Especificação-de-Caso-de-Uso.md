@@ -1,8 +1,8 @@
-# Caso de Uso - Gerenciar Despesas
+# Caso de Uso - Gerenciar Receitas e Despesas
 
 ## 1. Diagrama de Caso de Uso
 
-## 2. Especificações de Caso de Uso
+## 2. Descricão de Caso de Uso
 
 ### 2.1 Atores
 

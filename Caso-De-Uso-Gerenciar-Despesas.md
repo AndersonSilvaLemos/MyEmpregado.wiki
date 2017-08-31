@@ -1,6 +1,6 @@
 ## CSU - Gerenciar Despesas
 ###  Ator Principal: Administrador
-###  Resumo: Este caso de uso tem como objetivo atender a funcionalidade do ator de cadastrar receitas no sistema
+###  Resumo: Este caso de uso tem como objetivo atender a funcionalidade do ator de gerenciar despesa no sistema
 ###  Pré Condições: Ator deve estar devidamente logado no sistema
 
 ***

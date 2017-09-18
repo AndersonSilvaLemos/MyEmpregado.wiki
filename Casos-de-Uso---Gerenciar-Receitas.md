@@ -27,4 +27,5 @@
 ####  4 - Sistema remove registro e atualiza para tela principal de últimos lançamentos
 
 ##  Validações e restrições
-
+#### 1 - Não serão permitidos lançamentos de valores negativos
+#### 2 - N

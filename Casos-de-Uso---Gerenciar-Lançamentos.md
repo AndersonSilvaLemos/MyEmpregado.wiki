@@ -6,10 +6,10 @@
 ***
 
 ##  Fluxo Principal
-1 - Sistema apresenta últimos lançamento de receitas e despesas
-2 - Sistema disponibiliza opção para pesquisa e inclusão de lançamentos
-3 - Ator informa pesquisa desejada 
-4 - Sistema carrega resultados com base na solicitação
+####  1 - Sistema apresenta últimos lançamento de receitas e despesas
+####  2 - Sistema disponibiliza opção para pesquisa e inclusão de lançamentos
+####  3 - Ator informa pesquisa desejada 
+####  4 - Sistema carrega resultados com base na solicitação
 
 ##  Fluxo Alternativo: Incluir Lançamento
 ####  1 - Ator seleciona opção "incluir" na tela principal 

@@ -27,6 +27,6 @@
 
 ##  Validações e restrições
 #### 1 - Não serão permitidos lançamentos de valores negativos
-#### 2 - Ver com professor sobre datas.........
+#### 2 - O sistema não deverá permitir lançamentos com datas futuras
 
 ![Proto](https://github.com/AndersonSilvaLemos/MyEmpregado/blob/master/Lancamento.jpg)

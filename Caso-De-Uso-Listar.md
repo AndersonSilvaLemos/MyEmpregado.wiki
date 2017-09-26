@@ -7,8 +7,8 @@
 
 ##  Fluxo Principal
 ####  1 - Sistema apresenta últimos lançamento de receitas e despesas
-####  2 - Sistema disponibiliza opção para pesquisa e inclusão de lançamentos
-####  3 - Ator informa pesquisa desejada 
+####  2 - Sistema disponibiliza opções para pesquisa (período, atividade) e inclusão de lançamentos
+####  3 - Ator informa período e/ou atividade desejada e clica em ok 
 ####  4 - Sistema carrega resultados com base na solicitação
 
 ##  Fluxo Alternativo: Alterar Lançamento

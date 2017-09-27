@@ -1,3 +1,4 @@
+![Proto](https://github.com/AndersonSilvaLemos/MyEmpregado/blob/master/DigramCasoUso.jpg)
 ## CSU - Listar Lançamentos
 ###  Ator Principal: Administrador
 ###  Resumo: Este caso de uso tem como objetivo atender a funcionalidade do ator de listar ou pesquisar lançamenos no sistema

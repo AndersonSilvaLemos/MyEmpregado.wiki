@@ -1,3 +1,4 @@
+![Proto](https://github.com/AndersonSilvaLemos/MyEmpregado/blob/master/DigramCasoUso.jpg)
 ## CSU - Gerenciar Lançamentos
 ###  Ator Principal: Administrador
 ###  Resumo: Este caso de uso tem como objetivo atender a funcionalidade do ator de gerenciar receitas no sistema

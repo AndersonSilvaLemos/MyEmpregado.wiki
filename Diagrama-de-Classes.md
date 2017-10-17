@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://github.com/AndersonSilvaLemos/MyEmpregado/blob/master/DiagramaClasseMEI.jpg)

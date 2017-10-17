@@ -1,0 +1,1 @@
+![DER](https://github.com/AndersonSilvaLemos/MyEmpregado/blob/master/DiagramaClasseMEI.jpg)
